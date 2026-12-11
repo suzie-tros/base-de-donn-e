@@ -1,0 +1,220 @@
+{
+  "Nom": "mcd",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "4fc1467f-1daf-4e58-8794-2a17ffa7f243",
+      "Nom": "EQUIPE",
+      "X": 180,
+      "Y": 390,
+      "Attributs": [
+        {
+          "Nom": "codeEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "nomEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "90db70f0-5e36-41e2-8dc5-07a8b293a1f4",
+      "Nom": "DEVELOPPEUR",
+      "X": 470,
+      "Y": 580,
+      "Attributs": [
+        {
+          "Nom": "numDev",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "psueod",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "nomDev",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "dateArrivee",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "b16ff438-7d32-426b-bc5e-8b658c525b6b",
+      "Nom": "JEU",
+      "X": 790,
+      "Y": 400,
+      "Attributs": [
+        {
+          "Nom": "codeJeu",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "titre",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "e553a160-c509-4a62-a0b4-94bdcf45f6cf",
+      "Nom": "SPECIALITE",
+      "X": 470,
+      "Y": 800,
+      "Attributs": [
+        {
+          "Nom": "codeSpecialite",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "libelleSpecialite",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "tarifHoraire",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "4fc1467f-1daf-4e58-8794-2a17ffa7f243",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "b16ff438-7d32-426b-bc5e-8b658c525b6b",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "90db70f0-5e36-41e2-8dc5-07a8b293a1f4",
+          "Cardinalite": "0,n",
+          "Role": "chef de projet"
+        }
+      ],
+      "Id": "8c7356b2-26df-4362-bc92-99e66b0704fe",
+      "Nom": "PRODUIRE",
+      "X": 470,
+      "Y": 310,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "4fc1467f-1daf-4e58-8794-2a17ffa7f243",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "90db70f0-5e36-41e2-8dc5-07a8b293a1f4",
+          "Cardinalite": "1,1",
+          "Role": ""
+        }
+      ],
+      "Id": "4a1577e3-f6e1-422c-9b28-3f1cede4f7ac",
+      "Nom": "APPARTENIR",
+      "X": 330,
+      "Y": 470,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "90db70f0-5e36-41e2-8dc5-07a8b293a1f4",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "b16ff438-7d32-426b-bc5e-8b658c525b6b",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "7007527d-7a69-4a70-8449-92e80ffe53d9",
+      "Nom": "CONTRIBUER",
+      "X": 620,
+      "Y": 480,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "90db70f0-5e36-41e2-8dc5-07a8b293a1f4",
+          "Cardinalite": "0,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "4fc1467f-1daf-4e58-8794-2a17ffa7f243",
+          "Cardinalite": "1,1",
+          "Role": ""
+        }
+      ],
+      "Id": "7834d805-e811-4240-9d36-fdebd9abd5cc",
+      "Nom": "DIRIGER",
+      "X": 280,
+      "Y": 690,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "90db70f0-5e36-41e2-8dc5-07a8b293a1f4",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "e553a160-c509-4a62-a0b4-94bdcf45f6cf",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "c8d6a8a7-6906-4b8a-af67-a12e727e8f7d",
+      "Nom": "AVOIR",
+      "X": 470,
+      "Y": 700,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "b16ff438-7d32-426b-bc5e-8b658c525b6b",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "90db70f0-5e36-41e2-8dc5-07a8b293a1f4",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "1ff8d210-5c34-488a-952c-c654e9e212d6",
+      "Nom": "TRAVAILLER SUR",
+      "X": 690,
+      "Y": 680,
+      "Attributs": [
+        {
+          "Nom": "nbHeures",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ]
+}

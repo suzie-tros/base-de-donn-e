@@ -1,0 +1,136 @@
+{
+  "Nom": "sem-tp1-corps-celestes",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "030bbcce-6647-4f06-9a22-3e994ed05536",
+      "Nom": "CORPS_CELESTE",
+      "X": 440,
+      "Y": 380,
+      "Attributs": [
+        {
+          "Nom": "idCorps",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    },
+    {
+      "Id": "1b5413ec-012c-42d8-bea6-f67c789ffac2",
+      "Nom": "SYSTEME",
+      "X": 440,
+      "Y": 220,
+      "Attributs": [
+        {
+          "Nom": "idSysteme",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    },
+    {
+      "Id": "59c6b1cd-5a14-4655-b5e0-5b1ad3153574",
+      "Nom": "MATIERE",
+      "X": 770,
+      "Y": 380,
+      "Attributs": [
+        {
+          "Nom": "idMatiere",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    },
+    {
+      "Id": "997deab7-5d55-432b-8a71-15499184c5bc",
+      "Nom": "TYPE_CORPS",
+      "X": 140,
+      "Y": 380,
+      "Attributs": [
+        {
+          "Nom": "idCorps",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "030bbcce-6647-4f06-9a22-3e994ed05536",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "59c6b1cd-5a14-4655-b5e0-5b1ad3153574",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "335ee864-a0e6-4f90-be38-d2871e9b3ab2",
+      "Nom": "COMPOSER",
+      "X": 600,
+      "Y": 380,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "1b5413ec-012c-42d8-bea6-f67c789ffac2",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "030bbcce-6647-4f06-9a22-3e994ed05536",
+          "Cardinalite": "1,1",
+          "Role": ""
+        }
+      ],
+      "Id": "e4ab5c74-742e-43ea-8de1-399b6485dcf8",
+      "Nom": "APPARTNENIR",
+      "X": 440,
+      "Y": 300,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "030bbcce-6647-4f06-9a22-3e994ed05536",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "997deab7-5d55-432b-8a71-15499184c5bc",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "7a3e8638-33c3-4db0-b3fd-caee33913100",
+      "Nom": "ETRE DE TYPE",
+      "X": 290,
+      "Y": 380,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "030bbcce-6647-4f06-9a22-3e994ed05536",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "030bbcce-6647-4f06-9a22-3e994ed05536",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "df489c33-d7ee-4913-8e3c-7935c87c7280",
+      "Nom": "ORBITER",
+      "X": 440,
+      "Y": 490,
+      "Attributs": []
+    }
+  ]
+}
